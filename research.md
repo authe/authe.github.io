@@ -6,6 +6,8 @@ permalink: /research/
 
 #### publications
 
+[Central Bank Crisis Interventions and the Term Structure of Market Fear](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3774218) with Jon Danielsson (LSE), Lerby Ergun (Bank of Canada), Mattia Bevilacqua (University of Liverpool) and Jean-Pierre Zigrand (LSE), <em>Journal of Money, Credit & Banking</em>, forthcoming.
+
 [Artificial intelligence and financial crises](https://www.sciencedirect.com/science/article/abs/pii/S1572308925000828) with Jon Danielsson (LSE), <em>Journal of Financial Stability</em>, volume 80(101453), 2025.
 
 [Financial Transaction Taxes and the Informational Efficiency of Financial Markets: A Structural Estimation](https://www.sciencedirect.com/science/article/abs/pii/S0304405X22000940) with Marco Cipriani (NY Fed) and Antonio Guarino (UCL), <em>Journal of Financial Economics</em>, volume 146(3), 2022.
@@ -17,8 +19,6 @@ permalink: /research/
 [Specialization in Financial Markets](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5083905) with Milena Wittwer (Columbia University).
 
 [Demand-Driven Risk Premia in FX and Bond Markets](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5095671) with Ingomar Krohn, Rishi Vala and Jun Yang (Bank of Canada), <em>Bank of Canada Staff Working Paper</em> 2025-29.
-
-[Central Bank Crisis Interventions and the Term Structure of Market Fear](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3774218) with Jon Danielsson (LSE), Lerby Ergun (Bank of Canada), Mattia Bevilacqua (University of Liverpool) and Jean-Pierre Zigrand (LSE), <em>Bank of Canada Staff Working Paper</em> 2026-17, R&R at the <em>Journal of Money, Credit & Banking</em>.
 
 [Strategic Uncertainty in Financial Markets: Evidence from a Consensus Pricing Service](https://authe.github.io/assets/StrategicUncertaintyOTCMarkets.pdf) with Lerby Ergun (Bank of Canada), R&R at the <em> Journal of Finance</em>.
 
