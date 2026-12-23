@@ -6,7 +6,7 @@ permalink: /research/
 
 #### publications
 
-[Central Bank Crisis Interventions and the Term Structure of Market Fear](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3774218) with Jon Danielsson (LSE), Lerby Ergun (Bank of Canada), Mattia Bevilacqua (University of Liverpool) and Jean-Pierre Zigrand (LSE), <em>Journal of Money, Credit & Banking</em>, forthcoming.
+[Central Bank Crisis Interventions and the Term Structure of Market Fear](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3774218) with Jon Danielsson (LSE), Lerby Ergun (AFM), Mattia Bevilacqua (University of Liverpool) and Jean-Pierre Zigrand (LSE), <em>Journal of Money, Credit & Banking</em>, forthcoming.
 
 [Artificial intelligence and financial crises](https://www.sciencedirect.com/science/article/abs/pii/S1572308925000828) with Jon Danielsson (LSE), <em>Journal of Financial Stability</em>, volume 80(101453), 2025.
 
@@ -20,7 +20,7 @@ permalink: /research/
 
 [Demand-Driven Risk Premia in FX and Bond Markets](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5095671) with Ingomar Krohn, Rishi Vala and Jun Yang (Bank of Canada), <em>Bank of Canada Staff Working Paper</em> 2025-29.
 
-[Strategic Uncertainty in Financial Markets: Evidence from a Consensus Pricing Service](https://authe.github.io/assets/StrategicUncertaintyOTCMarkets.pdf) with Lerby Ergun (Bank of Canada), R&R at the <em> Journal of Finance</em>.
+[Strategic Uncertainty in Financial Markets: Evidence from a Consensus Pricing Service](https://authe.github.io/assets/StrategicUncertaintyOTCMarkets.pdf) with Lerby Ergun (AFM), R&R at the <em> Journal of Finance</em>.
 
 
 #### policy briefs
