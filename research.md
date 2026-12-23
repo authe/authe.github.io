@@ -16,7 +16,7 @@ permalink: /research/
 
 #### working papers
 
-[Specialization in Financial Markets](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5083905) with Milena Wittwer (Columbia University).
+[Dealer Specialization and Arbitrage Capacity](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5083905) with Milena Wittwer (Columbia University).
 
 [Demand-Driven Risk Premia in FX and Bond Markets](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5095671) with Ingomar Krohn, Rishi Vala and Jun Yang (Bank of Canada), <em>Bank of Canada Staff Working Paper</em> 2025-29.
 
@@ -24,6 +24,10 @@ permalink: /research/
 
 
 #### policy briefs
+
+[Canada’s Cross-Border Carry Trade](https://www.bankofcanada.ca/2026/10/staff-analytical-paper-2026-54/) with Bruno Feunou, Rishi Vala and Jean-Sébastien Fontaine (Bank of Canada), <em>Bank of Canada Staff Analytical Paper</em> 2026-54, 2026.
+
+[Hedge funds and bond market liquidity dynamics at the onset of the 2026 Middle East conflict](https://www.bankofcanada.ca/2026/09/staff-analytical-paper-2026-42/) with Vincent Meh and Jabir Sandhu (Bank of Canada), <em>Bank of Canada Staff Analytical Paper</em> 2026-42, 2026.
 
 [Balancing the Canadian Repo Market through QT: The Diminishing Role of Settlement Balances](https://www.bankofcanada.ca/2026/09/staff-analytical-paper-2026-40/) with Evan Dudley (Queen's), Jean-Sebastien Fontaine, Dimitri Hadjistavropoulos, Neil Maru, Sofia Tchamova and Jun Yang (Bank of Canada), <em>Bank of Canada Staff Analytical Paper</em>, 2026.
 
